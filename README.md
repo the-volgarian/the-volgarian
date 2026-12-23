@@ -1,39 +1,25 @@
-# 🏄🏻 TheVolgarian
+[![TheVolgarian • CodeArtisan(Developer) • Wildcard • Bulgaria • JavaScript, TypeScript, HTML, Lua, Deluge](assets/profile.svg)](https://github.com/the-volgarian)
 
-**`CodeArtisan(Developer)`**
+![About me — I'm a junior developer who enjoys turning ideas into websites that are easy to use. I start by researching the project and its requirements, then sketch the interface in Photoshop. Before I write code, I map out how people will move through the site and what each interaction should do. I build the final site with HTML, CSS, JavaScript and modern frameworks such as React.](assets/about.svg)
 
-I'm a Junior Developer with a passion for creating innovative and functional websites. My development process starts with thorough research, where I begin by researching the project and its requirements. I then move on to UI Design, where I carefully plan and sketch the user interface using Photoshop. Afterward, I focus on Functionality Planning, thinking through how users will interact with the product and ensuring everything works smoothly. Finally, I dive into Programming, where I start coding using HTML, CSS, JavaScript, and employ modern frameworks and technologies to build a seamless, functional site.
+![HTML5, CSS3, JavaScript, TypeScript, React, Visual Studio Code, Photoshop, Blender, Unity, Deluge, PixiJS and GSAP](assets/tools.svg)
 
-<!-- Social badges section -->
+![GitHub stats](assets/heading.svg)
+
 <p align="center">
-  <a href="https://github.com/the-volgarian?tab=repositories&sort=stargazers">
-    <img alt="total stars" title="Total stars on GitHub" src="https://custom-icon-badges.demolab.com/github/stars/the-volgarian?color=55960c&style=for-the-badge&labelColor=488207&logo=star"/></a>
-  <a href="https://github.com/the-volgarian?tab=followers">
-    <img alt="followers" title="Follow me on Github" src="https://custom-icon-badges.demolab.com/github/followers/the-volgarian?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=person-add&label=Follow&logoColor=white"/></a>
+<a href="https://github.com/the-volgarian?tab=repositories"><img width="32%" src="assets/repo.svg" alt="Repositories"></a>
+<a href="https://github.com/the-volgarian?tab=repositories&sort=stargazers"><img width="32%" src="assets/star.svg" alt="Stars"></a>
+<a href="https://github.com/the-volgarian?tab=followers"><img width="32%" src="assets/follow.svg" alt="Followers"></a>
 </p>
 
----
+<img src="assets/activity.svg" width="49%" alt="activity"> <img src="assets/languages.svg" width="49%" alt="languages">
 
-### 🧰 Languages and Tools
+![Contribution calendar](assets/calendar.svg)
 
-<img align="left" alt="Visual Studio Code" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" style="padding-right:10px;" />
-<img align="left" alt="HTML5" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" style="padding-right:10px;" />
-<img align="left" alt="CSS3" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" style="padding-right:10px;" />
-<img align="left" alt="JavaScript" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" style="padding-right:10px;" />
-<img align="left" alt="React" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" style="padding-right:10px;" />
-<img align="left" alt="React" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" style="padding-right:10px;" />
-<img align="left" alt="React" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/photoshop/photoshop-original.svg" style="padding-right:10px;" />
-<img align="left" alt="React" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/blender/blender-original.svg" style="padding-right:10px;" />
-<img align="left" alt="React" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/unity/unity-original.svg" style="padding-right:10px;" />
-          
-<br />
-<br />
+![Projects](assets/projects.svg)
 
-#
+<a href="https://github.com/the-volgarian/array-methods-ts"><img src="assets/array-methods-ts.svg" width="49%" alt="array-methods-ts"></a> <a href="https://github.com/the-volgarian/forum-project"><img src="assets/forum-project.svg" width="49%" alt="forum-project"></a>
 
-### 📊 Stats
+<a href="https://github.com/the-volgarian/giphy-project"><img src="assets/giphy-project.svg" width="49%" alt="giphy-project"></a> <a href="https://github.com/the-volgarian/quiz-project"><img src="assets/quiz-project.svg" width="49%" alt="quiz-project"></a>
 
-<a href="https://github.com/the-volgarian/github-readme-stats"><img align="center" src="https://github-readme-stats.vercel.app/api?username=the-volgarian&show_icons=true&include_all_commits=true&theme=gruvbox&hide_border=true" alt="Volgarian's github stats" /></a>
-<!-- <a href="https://github.com/the-volgarian/github-readme-stats"><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=the-volgarian&layout=compact&theme=gruvbox&hide_border=true" /></a> -->
-
-#
+[Follow @the-volgarian](https://github.com/the-volgarian) · [All commits and stats](https://github-readme-stats.vercel.app/api?username=the-volgarian&show_icons=true&include_all_commits=true&theme=gruvbox&hide_border=true) · [Email](mailto:v.ivaylov.vladimirov@gmail.com)
