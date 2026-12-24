@@ -1,3 +1,4 @@
+[README.md](https://github.com/user-attachments/files/36823851/README.md)
 <p align="center">
   <a href="https://github.com/the-volgarian"><img src="./id-front.svg" width="856" alt="TheVolgarian — Developer identity card, front"></a>
   <br>
@@ -9,22 +10,14 @@
 
 ![HTML5, CSS3, JavaScript, TypeScript, React, Visual Studio Code, Photoshop, Blender, Unity, Deluge, PixiJS and GSAP](./tools.svg)
 
-![GitHub stats](./heading.svg)
+![GitHub stats](./github-stats.svg)
 
-<p align="center">
-<a href="https://github.com/the-volgarian?tab=repositories"><img width="32%" src="./repo.svg" alt="Repositories"></a>
-<a href="https://github.com/the-volgarian?tab=repositories&sort=stargazers"><img width="32%" src="./star.svg" alt="Stars"></a>
-<a href="https://github.com/the-volgarian?tab=followers"><img width="32%" src="./follow.svg" alt="Followers"></a>
-</p>
-
-<img src="./activity.svg" width="49%" alt="activity"> <img src="./languages.svg" width="49%" alt="languages">
+<img src="./activity.svg" width="50%" alt="activity"><img src="./languages.svg" width="50%" alt="languages">
 
 ![Contribution calendar](./calendar.svg)
 
 ![Projects](./projects.svg)
 
-<a href="https://github.com/the-volgarian/array-methods-ts"><img src="./array-methods-ts.svg" width="49%" alt="array-methods-ts"></a> <a href="https://github.com/the-volgarian/forum-project"><img src="./forum-project.svg" width="49%" alt="forum-project"></a>
-
-<a href="https://github.com/the-volgarian/giphy-project"><img src="./giphy-project.svg" width="49%" alt="giphy-project"></a> <a href="https://github.com/the-volgarian/quiz-project"><img src="./quiz-project.svg" width="49%" alt="quiz-project"></a>
+<a href="https://github.com/the-volgarian/array-methods-ts"><img src="./array-methods-ts.svg" width="50%" alt="array-methods-ts"></a><a href="https://github.com/the-volgarian/forum-project"><img src="./forum-project.svg" width="50%" alt="forum-project"></a><a href="https://github.com/the-volgarian/giphy-project"><img src="./giphy-project.svg" width="50%" alt="giphy-project"></a><a href="https://github.com/the-volgarian/quiz-project"><img src="./quiz-project.svg" width="50%" alt="quiz-project"></a>
 
 [Follow @the-volgarian](https://github.com/the-volgarian) · [All commits and stats](https://github-readme-stats.vercel.app/api?username=the-volgarian&show_icons=true&include_all_commits=true&theme=gruvbox&hide_border=true) · [Email](mailto:v.ivaylov.vladimirov@gmail.com)
