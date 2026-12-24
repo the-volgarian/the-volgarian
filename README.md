@@ -5,5 +5,3 @@
 ![GitHub stats](./github-stats.svg)
 
 ![Activity and languages](./activity-languages.svg)
-
-[Follow @the-volgarian](https://github.com/the-volgarian) · [All commits and stats](https://github-readme-stats.vercel.app/api?username=the-volgarian&show_icons=true&include_all_commits=true&theme=gruvbox&hide_border=true) · [Email](mailto:v.ivaylov.vladimirov@gmail.com)
