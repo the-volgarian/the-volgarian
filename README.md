@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/36823851/README.md)
+[README.md](https://github.com/user-attachments/files/36824116/README.md)
 <p align="center">
   <a href="https://github.com/the-volgarian"><img src="./id-front.svg" width="856" alt="TheVolgarian — Developer identity card, front"></a>
   <br>
@@ -12,7 +12,7 @@
 
 ![GitHub stats](./github-stats.svg)
 
-<img src="./activity.svg" width="50%" alt="activity"><img src="./languages.svg" width="50%" alt="languages">
+![Activity and languages](./activity-languages.svg)
 
 ![Contribution calendar](./calendar.svg)
 
