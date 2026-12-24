@@ -5,11 +5,11 @@ from html import escape
 import json,math,os,textwrap
 from urllib.request import Request,urlopen
 NAMES=['array-methods-ts','forum-project','giphy-project','quiz-project']
-O='#FFB46B'
-B='#A4D6FF'
-M='#A2AEC1'
-P=['#263143','#315174','#417FB0','#72B9E9','#ACE3FF']
-def t(x,y,v,size=17,c='#F0F5FF',align='start',bold=False):
+O='#5ebd7a'
+B='#65cc84'
+M='#55ab6f'
+P=['#18301f','#264c31','#39744b','#55ab6f','#6ad78b']
+def t(x,y,v,size=17,c='#78f39d',align='start',bold=False):
  return f'<text x="{x}" y="{y}" text-anchor="{align}" font-size="{size}" fill="{c}" font-weight="{700 if bold else 400}">{escape(str(v))}</text>'
 def box(x,y,w,h,c,edge='none'):
  return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="2" fill="{c}" stroke="{edge}"/>'
@@ -45,32 +45,32 @@ def terminal(name,s,w,h):
  s=re.sub(r'<text [^>]+>[^<]*</text>','',s,count=1)
  s=s.replace('rx="2"','rx="0"').replace('Open a repository','[ click to open ]').replace('12 months / log scale','[ log scale ]').replace('by repository','[ primary ]')
  prefix={'calendar':'04','projects':'05'}.get(name,'~')
- header=t(20,38,prefix+' $',18,'#78DDBA',bold=True)+t(78,38,cmd,19,B if card else O,bold=True)
+ header=t(20,38,prefix+' $',18,'#61c37e',bold=True)+t(78,38,cmd,19,B if card else O,bold=True)
  if name=='projects':
-  header+='<style>@media(prefers-reduced-motion:no-preference){.cursor{animation:blink 1s steps(1) infinite}}@keyframes blink{50%{opacity:0}}</style><rect class="cursor" x="235" y="23" width="10" height="18" fill="#78DDBA"/>'
- if not card and name!='projects':header+=t(16,60,'+'+'-'*int((w-55)/9.6)+'+',16,'#546681')
- edge=f'<rect x="1" y="1" width="{w-2}" height="{h-2}" fill="none" stroke="#39485D"/>'
- for x in (1,w-13):
-  for y in (1,h-2):edge+=f'<path d="M{x} {y}h12" stroke="#82B5D6" stroke-width="2"/>'
- return edge+header+s
+  header+='<style>@media(prefers-reduced-motion:no-preference){.cursor{animation:blink 1s steps(1) infinite}}@keyframes blink{50%{opacity:0}}</style><rect class="cursor" x="235" y="23" width="10" height="18" fill="#61c37e"/>'
+ if not card and name!='projects':header+=t(16,60,'+'+'-'*int((w-55)/9.6)+'+',16,'#316340')
+ return header+s
 
 def save(name,h,s,w=1012):
  s=terminal(name,soft(name,s),w,h)
- Path('assets/'+name+'.svg').write_text(f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" font-family="Liberation Mono,Consolas,monospace"><rect width="100%" height="100%" rx="2" fill="#171B24"/>{s}</svg>')
+ Path('assets/'+name+'.svg').write_text(f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" font-family="Liberation Mono,Consolas,monospace"><rect width="100%" height="100%" rx="12" fill="#0d1b11"/>{s}</svg>')
+def combine(activity, languages):
+ return ('<svg xmlns="http://www.w3.org/2000/svg" width="1012" height="328" viewBox="0 0 1012 328" font-family="Liberation Mono,Consolas,monospace"><rect width="1012" height="328" rx="12" fill="#0d1b11"/><path d="M506 25v278" stroke="#1b3724"/>'+activity+'<g transform="translate(512 0)">'+languages+'</g></svg>')
+
 def draw(nums,langs,days,total,repos,preview=False):
  s=t(28,42,'Activity',23,O,bold=True)+t(475,42,'12 months / log scale',15,M,'end')
  for i,(label,n) in enumerate(zip(['Commits','PRs','Issues','Stars','Repos'],nums)):
   x=65+i*93
   m=round(11*math.log1p(n)/math.log1p(max(1,*nums)))
   for j in range(11):
-   for k in range(3):s+=box(x-21+15*k,233-15*j,13,13,P[1+min(3,j//3)] if j<m else '#202735')
+   for k in range(3):s+=box(x-21+15*k,233-15*j,13,13,P[1+min(3,j//3)] if j<m else '#132719')
   s+=t(x,234-15*m,n,18,B,'middle',True)+t(x,276,label,16,M,'middle')
  s+=t(28,308,'Stars and repos are current totals.',15,M)
- save('activity',328,s,500)
+ activity=terminal('activity',soft('activity',s),500,328)
  s=t(25,42,'Languages',23,O,bold=True)+t(473,42,'by repository',15,M,'end')
  pairs=Counter(langs).most_common()
  if len(pairs)>7:pairs=pairs[:6]+[('Other',sum(n for _,n in pairs[6:]))]
- colors=['#8ACBFF','#FFB46B','#6CDDBA','#B79AFF','#FA8497','#E8DB80','#74829A']
+ colors=['#5fbf7c','#5ebd7a','#5fc07c','#52a56b','#4d9c65','#69d58a','#3f8053']
  start=acc=0
  for i,(name,n) in enumerate(pairs):
   acc+=n;end=round(100*acc/sum(langs.values()));y=94+30*i
@@ -78,7 +78,8 @@ def draw(nums,langs,days,total,repos,preview=False):
   s+=box(255,y-13,13,13,colors[i])+t(279,y,name[:14],16)+t(475,y,str(end-start)+'%',16,colors[i],'end')
   start=end
  s+=t(25,308,'1 square = 1%  /  primary language',15,M)
- save('languages',328,s,500)
+ languages=terminal('languages',soft('languages',s),500,328)
+ Path('assets/activity-languages.svg').write_text(combine(activity,languages))
  first=min(days);last=max(days);origin=first-timedelta(days=(first.weekday()+1)%7)
  run=best=0;finish=first
  for day,v in sorted(days.items()):
@@ -93,7 +94,7 @@ def draw(nums,langs,days,total,repos,preview=False):
    s+=t(x,83,day.strftime('%b'),14,M);prev=col
   s+=box(x,95+row*14,11,12,P[min(4,v.bit_length())],O if best and 0<=(finish-day).days<best else 'none')
  for i,label in enumerate(['Mon','Wed','Fri']):s+=t(22,120+i*28,label,14,M)
- s+=box(780,73,1,160,'#384354')+box(30,218,11,11,P[2],O)+t(53,229,'Longest streak',15,M)+t(496,229,'Less',14,M)
+ s+=box(780,73,1,160,'#20412a')+box(30,218,11,11,P[2],O)+t(53,229,'Longest streak',15,M)+t(496,229,'Less',14,M)
  for i,c in enumerate(P):s+=box(543+i*16,217,13,13,c)
  s+=t(632,229,'More',14,M)
  for i,(k,v) in enumerate([('Contributions',total),('Current streak',str(run)+' days'),('Longest streak',str(best)+' days')]):
