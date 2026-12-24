@@ -24,11 +24,12 @@ def update():
         page += 1
     from dashboard import refresh
     refresh(user, stars, all_repos)
+    p = Path("github-stats.svg")
+    svg = p.read_text()
     for key, value in (("repo", user["public_repos"]), ("star", stars), ("follow", user["followers"])):
-        p = Path("assets") / (key + ".svg")
-        svg, count = re.subn(r'(?<=id="' + key + r'">)\d+(?=</text>)', str(value), p.read_text())
+        svg, count = re.subn(r'(?<=id="' + key + r'">)\d+(?=</text>)', str(value), svg)
         assert count == 1
-        p.write_text(svg)
+    Path("assets/github-stats.svg").write_text(svg)
 
 if __name__ == "__main__":
     update()
