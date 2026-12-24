@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1012" height="329" viewBox="0 0 1012 329" role="img" aria-labelledby="title description" font-family="Liberation Mono, Consolas, monospace">
+  <title id="title">Professional experience</title>
+  <desc id="description">DFD Group, Junior Software Engineer, 1 year 6 months. Wildcard, Front-end Game Engineer, Present.</desc>
+  <rect width="1012" height="329" rx="12" fill="#0d1b11"/>
+  <text x="32" y="46" font-size="23" fill="#60c17d" font-weight="700">02 / Professional experience</text>
+  <path d="M56 103V223" fill="none" stroke="#3b7c51" stroke-width="2"/>
+  <circle cx="56" cy="103" r="8" fill="#0d1b11" stroke="#60c17d" stroke-width="2"/>
+  <circle cx="56" cy="223" r="8" fill="#78f39d"/>
+  <g transform="translate(88 0)">
+    <text y="113" fill="#78f39d" font-size="29" font-weight="700">DFD Group</text>
+    <text y="145" fill="#83d49b" font-size="22">Junior Software Engineer</text>
+    <text y="174" fill="#69ad80" font-size="17">1 yr 6 mos</text>
+    <text y="233" fill="#78f39d" font-size="29" font-weight="700">Wildcard</text>
+    <text y="265" fill="#83d49b" font-size="22">Front-end Game Engineer</text>
+    <text y="294" fill="#69ad80" font-size="17">Present</text>
+  </g>
+</svg>
